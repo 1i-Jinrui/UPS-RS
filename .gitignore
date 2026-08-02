@@ -1,0 +1,66 @@
+# Original source folders retained locally for reference only
+/Fiber_background_removal/
+/DualDomain_learning/
+
+# Data files and generated datasets
+/data/noise/*processed.mat
+/data/generated/*
+!/data/generated/README.md
+!/data/generated/README_zh.md
+*.mat
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.pkl
+*.pickle
+
+# Model checkpoints and exported weights
+/checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+
+# Training outputs and logs
+/outputs/
+/runs/
+/logs/
+/wandb/
+/tensorboard/
+*.log
+
+# Python cache, test and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+.codex_tmp/
+*.tmp
+*.temp
